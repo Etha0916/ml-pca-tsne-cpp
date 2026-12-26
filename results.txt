@@ -1,0 +1,33 @@
+資料大小：1849 個細胞 x 1000 個基因
+  HSC-like    238
+  Mono-like   559
+  Prog-like   610
+  cDC         149
+  cDC-like    293
+
+[PCA]
+PC1 ~ PC5 解釋變異 (%)：3.44  2.17  1.41  0.87  0.76  
+前 2 個 PC 累積：5.61 %
+前 50 個 PC 累積：23.70 %
+累積到 50% / 80% / 90% 需要的 PC 數：174 / 416 / 565
+
+[t-SNE]
+Perplexity = 30, NumPCAComponents = 50, KL divergence = 1.5321
+Perplexity = 10 的 KL divergence = 1.8669
+Perplexity = 30 的 KL divergence = 1.5321
+Perplexity = 50 的 KL divergence = 1.3219
+
+[比較：2 維結果]
+方法         silhouette        kNN 準確率
+PCA            0.0965         67.98%
+t-SNE          0.0751         70.96%
+
+[各類型的平均 silhouette]
+類型              PCA    t-SNE
+HSC-like     0.2400   0.0270
+Mono-like    0.4988   0.3047
+Prog-like   -0.1244   0.0109
+cDC         -0.1885   0.0775
+cDC-like    -0.1827  -0.1916
+
+MATLAB 版本：26.1.0.3346908 (R2026a) Update 5
